@@ -57,3 +57,7 @@ Engine prototype: build the extension with `cargo build --release` in `rust/hybr
 
 - **GuitarSet** (Xi et al., 2018), CC BY 4.0, downloaded with `mirdata`. `godot/phase7_data/clip_f32.raw` is an excerpt of one GuitarSet recording.
 - **SwiftF0** (Nieradzik, 2025), MIT licence (`godot/models/LICENSE-swift-f0`).
+
+## Licence
+
+The code and results of this repository are released under the MIT licence (`LICENSE`). The third-party data and models above keep their own licences.
