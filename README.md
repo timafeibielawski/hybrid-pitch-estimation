@@ -27,7 +27,14 @@ The hybrid runs the McLeod Pitch Method (MPM) on every hop and lets the compact 
 | 6 Compute-budget simulation | `results/results_phase6_governor_sim/phase6_governor_results.md` | 6 |
 | 7 Rust/Godot engine run | `results/results_phase7_engine/phase7_engine_results.md` | 6 |
 
-The per-frame timing traces of the main benchmark (`*_timing_*.csv`, about 580 MB) are not included because of their size. Running the benchmark recreates them; the phase 4b, 5a, 5b and 5c scripts read them.
+Two zip files are attached to the release [v1.0](https://github.com/timafeibielawski/hybrid-pitch-estimation/releases/tag/v1.0) because of their size:
+
+| File | Contents |
+|---|---|
+| `full15_timing_traces.zip` (150 MB) | The 30 per-frame timing traces of the main benchmark (`*_timing_dsp.csv`, `*_timing_swiftf0.csv`, 580 MB unpacked). Phase 4 and the phase 4b, 5a, 5b and 5c scripts read them. |
+| `pilot_results.zip` (76 MB) | The pilot runs on synthetic signals and on the first GuitarSet recordings (Section 3.2 of the thesis). |
+
+Unzip both in the repository root; the files land in their result folders. Running the benchmark recreates the traces as well. `results/replay_cache/` is built by `replay_engine.py` on first use.
 
 ## Running it
 
