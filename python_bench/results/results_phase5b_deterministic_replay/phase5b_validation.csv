@@ -1,0 +1,1756 @@
+track,condition,method,max_abs_metric_diff,accepted_diff
+00_BN1-129-Eb_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+00_BN1-129-Eb_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+01_Funk3-112-C#_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+02_Jazz1-130-D_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+03_Rock1-130-A_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+04_SS1-100-C#_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+05_BN2-131-B_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+00_Funk1-114-Ab_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+02_Rock2-142-D_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+03_SS2-88-F_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+04_BN3-119-G_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+05_Funk2-108-Eb_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+01_Rock3-117-Bb_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,Clean,Naive_switch_conf_ge_0.5,0.0,0
+02_SS3-98-C_solo,Clean,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,Clean,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,Clean,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,Clean,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,Clean,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,Clean,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,Clean,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,Clean,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,Clean,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Naive_switch_conf_ge_0.5,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,Soft +12dB (formula),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Naive_switch_conf_ge_0.5,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Naive_switch_conf_ge_0.5,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Naive_switch_conf_ge_0.5,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 20dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Naive_switch_conf_ge_0.5,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Naive_switch_conf_ge_0.5,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Guard_oracle_onsets_c0.75_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.55_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.65_fallback1,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback0,0.0,0
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,Guard_spectral_flux_onsets_c0.75_fallback1,0.0,0

@@ -1,0 +1,10 @@
+[configuration]
+entry_symbol = "gdext_rust_init"
+compatibility_minimum = 4.1
+reloadable = true
+
+[libraries]
+; Phase 7: the Godot editor binary loads the "debug" entry, so it points at the optimised
+; release build for timing runs. Original: res://../rust/hybrid_pitch_gdext/target/debug/hybrid_pitch_gdext.dll
+windows.debug.x86_64 = "res://../rust/hybrid_pitch_gdext/target/release/hybrid_pitch_gdext.dll"
+windows.release.x86_64 = "res://../rust/hybrid_pitch_gdext/target/release/hybrid_pitch_gdext.dll"

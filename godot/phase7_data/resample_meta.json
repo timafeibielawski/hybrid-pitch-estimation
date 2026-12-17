@@ -1,0 +1,15 @@
+{
+  "track": "03_SS2-88-F_solo",
+  "condition": "Clean",
+  "sr": 44100,
+  "hop": 384,
+  "up": 160,
+  "down": 441,
+  "n_pre_remove": 11,
+  "h_len": 9262,
+  "window_samples": 5645,
+  "resampled_len": 2049,
+  "clip_samples": 1924048,
+  "dsp_check_max_abs_hz_400_frames": 0.0,
+  "polyphase_vs_resample_poly_max_abs": 3.725290298461914e-08
+}

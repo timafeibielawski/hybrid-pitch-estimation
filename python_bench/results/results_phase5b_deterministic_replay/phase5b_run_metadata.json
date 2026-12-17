@@ -1,0 +1,40 @@
+{
+  "generated": "2026-12-03T17:02:53.976637+00:00",
+  "script": "python_bench/phase5b_replay.py (engine: python_bench/replay_engine.py)",
+  "inputs": [
+    "results/results_recheck_guitarset_full15/ (read-only)",
+    "results/results_phase4b_timing_repeats/phase4b_modelled_inference_ms.json",
+    "results/results_phase4b_timing_repeats/phase4b_timing_aggregate.csv",
+    "results/replay_cache/ (built from the two above plus data/guitarset)"
+  ],
+  "timing_levels_ms": {
+    "zero_0ms": 0.0,
+    "median": 1.901800002087839,
+    "p99": 2.9136420006034314,
+    "max": 3.3358000000589527,
+    "stress_+10ms": 11.901800002087839,
+    "stress_+25ms": 26.90180000208784,
+    "stress_+50ms": 51.90180000208784
+  },
+  "dsp_modelled_ms": 0.04659999831346795,
+  "validation": "1755 rows: measured-time replay equals frozen metrics (<=1e-12) and accepted corrections exactly",
+  "bootstrap": {
+    "n": 10000,
+    "seed": 20261203
+  },
+  "output_sha256": {
+    "phase5b_validation.csv": "774e065976645ade8f72b854110008ce3244b0146cbcb7dbcf44e495856974e8",
+    "phase5b_replay_metrics.csv": "e62d20ddb9cc103dd711b5047049c72f15e786b39a91bced88eaa1acbb7eb6bb",
+    "phase5b_sensitivity.csv": "9b15ff8e06b768808c85b2f46cdc0e76a7b2a8c58e514b9e8e6543423f946dcd",
+    "phase5b_measured_vs_modelled.csv": "8205d4673c846ccab2d50ae79d2e446c0042fe6f3a340caea69e9407f3d0a4d9",
+    "phase5b_h3_retest.csv": "309ab31935a1a928c79e1506442d127e400c0e35753c4bba127ba91128bce7e6",
+    "phase5b_sensitivity_summary.csv": "b82e0864a898a43c9f0c47a181344a38ea663e3a9244e62e3b9c75f0728588ca"
+  },
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  },
+  "runtime_s": 109.0
+}

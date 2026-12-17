@@ -1,0 +1,23 @@
+{
+  "run_id": "const_095_off_r1",
+  "mode": "const",
+  "load": 0.95,
+  "governor": false,
+  "duration_s": 20,
+  "main_core": 4,
+  "audio_core": 8,
+  "frame_budget_ms": 33.333333333333336,
+  "deadline_ms": 100,
+  "process_cpu_s": 18.2656,
+  "peak_working_set_mb": 121.99,
+  "audio_overruns": 0,
+  "audio_late_blocks": 0,
+  "audio_max_block_us": 666,
+  "dsp_ring_full": 0,
+  "ai_ring_full": 0,
+  "req_ring_full": 0,
+  "requests_sent": 2286,
+  "godot": "4.4-stable (official)",
+  "ort": "2.0.0-rc.15",
+  "os": "Windows"
+}

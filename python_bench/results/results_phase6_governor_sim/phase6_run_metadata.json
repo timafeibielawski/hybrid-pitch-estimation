@@ -1,0 +1,53 @@
+{
+  "generated": "2026-12-03T18:09:48.997833+00:00",
+  "script": "python_bench/phase6_governor_sim.py",
+  "design": {
+    "file": "PHASE6_DESIGN.md",
+    "sha256": "a5e289d4d035b5ea9cb8afd69af81c348ccd3c7384ebb22f302ce4012514f5a8",
+    "sha256_recorded_before_code": "a5e289d4d035b5ea9cb8afd69af81c348ccd3c7384ebb22f302ce4012514f5a8",
+    "recorded_at_utc": "2026-12-03T17:56:08Z"
+  },
+  "frame_budget_ms": 33.333333333333336,
+  "inference_ms": 1.901800002087839,
+  "hop_ms": 8.70748299319728,
+  "deadlines_ms": [
+    100.0,
+    250.0
+  ],
+  "profiles": [
+    "const_000",
+    "const_025",
+    "const_050",
+    "const_075",
+    "const_080",
+    "const_085",
+    "const_090",
+    "const_095",
+    "const_100",
+    "ramp"
+  ],
+  "policies": [
+    "k1",
+    "k2",
+    "k4",
+    "k8",
+    "governor"
+  ],
+  "validation": "unloaded always-on equals Phase 5c naive and current guard exactly (max diff 0.0)",
+  "output_sha256": {
+    "phase6_cells.csv": "ffc2d01c14ae24fe9492ecf27bf2ed3d724a7bbf66d00a86255b07733cbc1d61",
+    "phase6_ramp_bins.csv": "7624ce391660b7688d51e2444125accc231b9585abcbc056ba092bb5db887e63",
+    "phase6_tracks.csv": "124c764d525f9e2b415315bad1a2991dfe19b9d483a9b35259001bdd86584955",
+    "phase6_summary.csv": "11cac9002e3187c0087637ec293dae973780e3c1c456002c38df1575ac52358f",
+    "phase6_breaking_points.csv": "651d278ff64a3ca7c2aae93ed7caeaa66c8eb6ceac7dfdf5b872fb0d5f27c080",
+    "phase6_ramp_retained_gain.csv": "ea1f0e4ce2314290acf320143e10ddaeb5cf4459b9d68da995bba4803c628a89"
+  },
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  },
+  "status": "simulation of policy behaviour under a modelled budget; not an engine measurement",
+  "runtime_s": 34.8
+}

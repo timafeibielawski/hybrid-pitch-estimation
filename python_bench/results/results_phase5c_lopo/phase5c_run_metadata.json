@@ -1,0 +1,50 @@
+{
+  "generated": "2026-12-03T17:36:41.613908+00:00",
+  "script": "python_bench/phase5c_lopo.py",
+  "preregistration": {
+    "file": "PHASE5C_PREREGISTRATION.md",
+    "sha256": "456a6fb18382db3e07b5d21bc578647f6d46c5c6dfcf44d4bf6e414126a0cd16",
+    "sha256_recorded_before_code": "456a6fb18382db3e07b5d21bc578647f6d46c5c6dfcf44d4bf6e414126a0cd16",
+    "recorded_at_utc": "2026-12-03T17:21:46Z"
+  },
+  "timing_ms": 1.901800002087839,
+  "candidates": [
+    "naive",
+    "guard_t0.50_leashOn_onsetsOn",
+    "guard_t0.50_leashOn_onsetsOff",
+    "guard_t0.50_leashOff_onsetsOn",
+    "guard_t0.50_leashOff_onsetsOff",
+    "guard_t0.55_leashOn_onsetsOn",
+    "guard_t0.55_leashOn_onsetsOff",
+    "guard_t0.55_leashOff_onsetsOn",
+    "guard_t0.55_leashOff_onsetsOff",
+    "guard_t0.65_leashOn_onsetsOn",
+    "guard_t0.65_leashOn_onsetsOff",
+    "guard_t0.65_leashOff_onsetsOn",
+    "guard_t0.65_leashOff_onsetsOff",
+    "guard_t0.75_leashOn_onsetsOn",
+    "guard_t0.75_leashOn_onsetsOff",
+    "guard_t0.75_leashOff_onsetsOn",
+    "guard_t0.75_leashOff_onsetsOff"
+  ],
+  "deployable": "guard_t0.75_leashOn_onsetsOn",
+  "bootstrap": {
+    "n": 10000,
+    "seed": 20261203
+  },
+  "output_sha256": {
+    "phase5c_candidate_cells.csv": "0a141b4553abed90fadcd7dcfe8571448d0c7a1dfb4623ee32a52dfdf818d4c1",
+    "phase5c_candidate_tracks.csv": "33add48afa67c1cfeb6dfa7ac053c2f60dbcbe9628c53ae30546eb7abb60824e",
+    "phase5c_fold_selection.csv": "490c768ffc353d78cad763bdc7df0614ad3659ac54233e5e7caf1dcab2cee031",
+    "phase5c_heldout_tracks.csv": "57686762cbe7d5eaab812be444ff75c1f57bcfc508f77e27950686a93b9e4996",
+    "phase5c_tests.csv": "abb49ecf1eaf081a9aab9a33819c074b4192f98c6c64b3cc424f7f566fec14e6",
+    "phase5c_exploratory_frontier.csv": "b2bdbed9fabc1f04178be11619c179130ce968566a7da9f2458fe64b8b66fb55"
+  },
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  },
+  "runtime_s": 58.5
+}

@@ -1,0 +1,16 @@
+track,annotated_notes,notes_at_least_150ms,notes_shorter_than_100ms_excluded,eligible_sustained_monophonic_notes,eligible_reference_frames_5ms,eligible_reference_seconds
+00_BN1-129-Eb_solo,71,67,2,22,1741,8.705
+01_Funk3-112-C#_solo,167,77,23,49,2074,10.37
+02_Jazz1-130-D_solo,110,81,7,12,628,3.14
+03_Rock1-130-A_solo,58,53,2,48,2611,13.055
+04_SS1-100-C#_solo,71,48,8,36,2673,13.365
+05_BN2-131-B_solo,69,61,2,54,3012,15.06
+00_Funk1-114-Ab_solo,58,51,2,41,3743,18.715
+01_Jazz2-110-Bb_solo,132,85,7,72,3712,18.56
+02_Rock2-142-D_solo,64,63,0,59,4254,21.27
+03_SS2-88-F_solo,98,87,5,77,5520,27.6
+04_BN3-119-G_solo,69,58,8,52,4308,21.54
+05_Funk2-108-Eb_solo,61,44,4,42,3979,19.895
+00_Jazz3-137-Eb_solo,63,61,2,14,1281,6.405
+01_Rock3-117-Bb_solo,133,70,16,62,3311,16.555
+02_SS3-98-C_solo,127,112,3,104,5594,27.97

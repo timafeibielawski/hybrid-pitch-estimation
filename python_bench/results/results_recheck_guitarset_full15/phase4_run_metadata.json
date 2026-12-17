@@ -1,0 +1,173 @@
+{
+  "generated": "2026-12-03T20:41:13+01:00",
+  "script": "python_bench/phase4_statistics.py",
+  "inputs": [
+    "ALL_TRACKS_summary.csv",
+    "*_timing_dsp.csv",
+    "*_timing_swiftf0.csv",
+    "python_bench/phase2_guitarset_selection_audit.csv"
+  ],
+  "bootstrap": {
+    "type": "percentile, resampling tracks",
+    "repetitions": 10000,
+    "seed": 20261203,
+    "rng": "numpy.random.default_rng"
+  },
+  "wilcoxon": "scipy.stats.wilcoxon, two-sided, zero_method='wilcox'",
+  "effect_size": "matched-pairs rank-biserial r (|r|<.1 negligible, <.3 small, <.5 medium, else large)",
+  "multiplicity": "Holm within each comparison x metric over 9 per-condition tests; Holm across the pre-registered primary condition_average tests; secondary condition_average tests Holm within comparison and labelled exploratory",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "checks": {
+    "tracks_equal_manifest": true,
+    "n_tracks": 15,
+    "n_conditions": 9,
+    "n_methods": 22,
+    "summary_rows": 2970,
+    "expected_rows": 2970,
+    "primary_rows": 60,
+    "primary_rows_with_15_pairs": 60,
+    "primary_rows_missing_pairs": [],
+    "statistical_unit": "track (15 paired recordings); no per-frame or per-note observations tested",
+    "condition_average": "one mean over 9 conditions per track per method"
+  },
+  "method_labels": [
+    {
+      "method": "Guard_oracle_onsets_c0.55_fallback0",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "Guard_oracle_onsets_c0.55_fallback1",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "Guard_oracle_onsets_c0.65_fallback0",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "Guard_oracle_onsets_c0.65_fallback1",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "Guard_oracle_onsets_c0.75_fallback0",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "Guard_oracle_onsets_c0.75_fallback1",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "Guard_spectral_flux_onsets_c0.55_fallback0",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "Guard_spectral_flux_onsets_c0.55_fallback1",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "Guard_spectral_flux_onsets_c0.65_fallback0",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "Guard_spectral_flux_onsets_c0.65_fallback1",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "Guard_spectral_flux_onsets_c0.75_fallback0",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "Guard_spectral_flux_onsets_c0.75_fallback1",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "MPM_1024",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "MPM_2048",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "Naive_switch_conf_ge_0.5",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "SwiftF0_batch_offline_reference",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "SwiftF0_custom_buffer128_frame_minus4",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "SwiftF0_custom_buffer192_frame_minus4",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "SwiftF0_custom_buffer96_frame_minus4",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "SwiftF0_official_stream",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "YIN_1024",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    },
+    {
+      "method": "YIN_2048",
+      "rows": 135,
+      "tracks": 15,
+      "conditions": 9
+    }
+  ]
+}

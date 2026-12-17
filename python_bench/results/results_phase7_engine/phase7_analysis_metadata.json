@@ -1,0 +1,34 @@
+{
+  "generated": "2026-12-03T20:23:22.475988+00:00",
+  "script": "python_bench/phase7_analysis.py",
+  "design_sha256": "db6bdcc88b176f26e6ba512c19a90549221243bf2b1efe70b4585ee32898f9f8",
+  "runs": 51,
+  "runs_dir": "runs",
+  "primary_deadline_definition": "b_done_100",
+  "deadline_definitions": {
+    "a_drain_100": [
+      "t_drain",
+      0.1
+    ],
+    "b_done_100": [
+      "t_done",
+      0.1
+    ],
+    "c_drain_133": [
+      "t_drain",
+      0.13333333333333333
+    ]
+  },
+  "frame_miss_threshold_ms": 34.333333333333336,
+  "python": "3.14.6",
+  "output_sha256": {
+    "phase7_run_metrics.csv": "4157ba0d469cc0e29e42a64e1f270ef1fcb19ed94ae20e08be6be9032963838b",
+    "phase7_summary.csv": "42a89195735bdb53d4618ee049bc8686679d4b39cf2d695d78d3c94a9ecc7c8c",
+    "phase7_ramp_deciles.csv": "393f05748df94845e373d5bebca3c39db05e454cc84cc66224afee77e08beac6",
+    "phase7_ramp_deciles_summary.csv": "1556d872c2ee36e0135488fa036d5483fa56ea58b2fb4a53bdb479222e8e68f8",
+    "phase7_constant.csv": "5e235394a89fbb342cff8826de1458f442bda414428ae5a57a56e51bb0f55130",
+    "phase7_breaking_points.csv": "16cc2ab687855460bd9dfe27ae0878619e2c75fcef9207f4cc8f334e7f6388a3",
+    "phase7_latency.csv": "8c294603451c0fc886a0a37a624b7cd847ca9ea64fdad034eaacebaa30e491c1",
+    "phase7_consistency.csv": "7061e2f562a897ba3b850767af134a4b40ee4fe85e09e68b0227edd523ef3bd5"
+  }
+}

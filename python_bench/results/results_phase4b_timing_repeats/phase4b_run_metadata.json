@@ -1,0 +1,244 @@
+{
+  "generated": "2026-12-03T17:13:10+01:00",
+  "script": "python_bench/phase4b_timing.py",
+  "runner_imported_unchanged": "python_bench/thesis_recheck.py",
+  "repeats": 10,
+  "tracks": [
+    "00_BN1-129-Eb_solo",
+    "01_Funk3-112-C#_solo",
+    "02_Jazz1-130-D_solo",
+    "03_Rock1-130-A_solo",
+    "04_SS1-100-C#_solo",
+    "05_BN2-131-B_solo",
+    "00_Funk1-114-Ab_solo",
+    "01_Jazz2-110-Bb_solo",
+    "02_Rock2-142-D_solo",
+    "03_SS2-88-F_solo",
+    "04_BN3-119-G_solo",
+    "05_Funk2-108-Eb_solo",
+    "00_Jazz3-137-Eb_solo",
+    "01_Rock3-117-Bb_solo",
+    "02_SS3-98-C_solo"
+  ],
+  "condition": "Clean",
+  "shuffle_seed": 20261203,
+  "track_order_per_repeat": [
+    {
+      "repeat": 1,
+      "order": [
+        "02_Jazz1-130-D_solo",
+        "00_Jazz3-137-Eb_solo",
+        "05_BN2-131-B_solo",
+        "01_Rock3-117-Bb_solo",
+        "04_SS1-100-C#_solo",
+        "02_Rock2-142-D_solo",
+        "01_Jazz2-110-Bb_solo",
+        "00_Funk1-114-Ab_solo",
+        "04_BN3-119-G_solo",
+        "01_Funk3-112-C#_solo",
+        "03_SS2-88-F_solo",
+        "05_Funk2-108-Eb_solo",
+        "02_SS3-98-C_solo",
+        "03_Rock1-130-A_solo",
+        "00_BN1-129-Eb_solo"
+      ]
+    },
+    {
+      "repeat": 2,
+      "order": [
+        "02_Jazz1-130-D_solo",
+        "04_SS1-100-C#_solo",
+        "03_Rock1-130-A_solo",
+        "01_Rock3-117-Bb_solo",
+        "04_BN3-119-G_solo",
+        "02_Rock2-142-D_solo",
+        "00_Jazz3-137-Eb_solo",
+        "01_Funk3-112-C#_solo",
+        "00_BN1-129-Eb_solo",
+        "05_BN2-131-B_solo",
+        "03_SS2-88-F_solo",
+        "05_Funk2-108-Eb_solo",
+        "00_Funk1-114-Ab_solo",
+        "01_Jazz2-110-Bb_solo",
+        "02_SS3-98-C_solo"
+      ]
+    },
+    {
+      "repeat": 3,
+      "order": [
+        "02_Jazz1-130-D_solo",
+        "02_SS3-98-C_solo",
+        "00_BN1-129-Eb_solo",
+        "00_Jazz3-137-Eb_solo",
+        "05_Funk2-108-Eb_solo",
+        "02_Rock2-142-D_solo",
+        "03_Rock1-130-A_solo",
+        "00_Funk1-114-Ab_solo",
+        "04_BN3-119-G_solo",
+        "03_SS2-88-F_solo",
+        "05_BN2-131-B_solo",
+        "04_SS1-100-C#_solo",
+        "01_Rock3-117-Bb_solo",
+        "01_Jazz2-110-Bb_solo",
+        "01_Funk3-112-C#_solo"
+      ]
+    },
+    {
+      "repeat": 4,
+      "order": [
+        "03_Rock1-130-A_solo",
+        "03_SS2-88-F_solo",
+        "01_Funk3-112-C#_solo",
+        "05_BN2-131-B_solo",
+        "02_Rock2-142-D_solo",
+        "00_Jazz3-137-Eb_solo",
+        "00_Funk1-114-Ab_solo",
+        "01_Rock3-117-Bb_solo",
+        "00_BN1-129-Eb_solo",
+        "05_Funk2-108-Eb_solo",
+        "02_Jazz1-130-D_solo",
+        "04_SS1-100-C#_solo",
+        "01_Jazz2-110-Bb_solo",
+        "04_BN3-119-G_solo",
+        "02_SS3-98-C_solo"
+      ]
+    },
+    {
+      "repeat": 5,
+      "order": [
+        "05_BN2-131-B_solo",
+        "05_Funk2-108-Eb_solo",
+        "01_Funk3-112-C#_solo",
+        "04_BN3-119-G_solo",
+        "01_Jazz2-110-Bb_solo",
+        "01_Rock3-117-Bb_solo",
+        "02_Rock2-142-D_solo",
+        "03_SS2-88-F_solo",
+        "00_Jazz3-137-Eb_solo",
+        "02_SS3-98-C_solo",
+        "02_Jazz1-130-D_solo",
+        "04_SS1-100-C#_solo",
+        "03_Rock1-130-A_solo",
+        "00_BN1-129-Eb_solo",
+        "00_Funk1-114-Ab_solo"
+      ]
+    },
+    {
+      "repeat": 6,
+      "order": [
+        "05_BN2-131-B_solo",
+        "00_Funk1-114-Ab_solo",
+        "01_Rock3-117-Bb_solo",
+        "01_Jazz2-110-Bb_solo",
+        "01_Funk3-112-C#_solo",
+        "02_Jazz1-130-D_solo",
+        "03_SS2-88-F_solo",
+        "02_SS3-98-C_solo",
+        "02_Rock2-142-D_solo",
+        "04_SS1-100-C#_solo",
+        "03_Rock1-130-A_solo",
+        "00_Jazz3-137-Eb_solo",
+        "04_BN3-119-G_solo",
+        "05_Funk2-108-Eb_solo",
+        "00_BN1-129-Eb_solo"
+      ]
+    },
+    {
+      "repeat": 7,
+      "order": [
+        "04_BN3-119-G_solo",
+        "01_Rock3-117-Bb_solo",
+        "04_SS1-100-C#_solo",
+        "00_Jazz3-137-Eb_solo",
+        "02_Jazz1-130-D_solo",
+        "03_SS2-88-F_solo",
+        "00_Funk1-114-Ab_solo",
+        "01_Funk3-112-C#_solo",
+        "02_SS3-98-C_solo",
+        "00_BN1-129-Eb_solo",
+        "03_Rock1-130-A_solo",
+        "01_Jazz2-110-Bb_solo",
+        "05_Funk2-108-Eb_solo",
+        "02_Rock2-142-D_solo",
+        "05_BN2-131-B_solo"
+      ]
+    },
+    {
+      "repeat": 8,
+      "order": [
+        "03_SS2-88-F_solo",
+        "02_Jazz1-130-D_solo",
+        "01_Jazz2-110-Bb_solo",
+        "01_Funk3-112-C#_solo",
+        "00_Jazz3-137-Eb_solo",
+        "04_SS1-100-C#_solo",
+        "03_Rock1-130-A_solo",
+        "01_Rock3-117-Bb_solo",
+        "02_SS3-98-C_solo",
+        "02_Rock2-142-D_solo",
+        "05_BN2-131-B_solo",
+        "04_BN3-119-G_solo",
+        "00_BN1-129-Eb_solo",
+        "05_Funk2-108-Eb_solo",
+        "00_Funk1-114-Ab_solo"
+      ]
+    },
+    {
+      "repeat": 9,
+      "order": [
+        "04_BN3-119-G_solo",
+        "01_Rock3-117-Bb_solo",
+        "02_Jazz1-130-D_solo",
+        "04_SS1-100-C#_solo",
+        "00_Jazz3-137-Eb_solo",
+        "02_Rock2-142-D_solo",
+        "05_BN2-131-B_solo",
+        "00_Funk1-114-Ab_solo",
+        "03_Rock1-130-A_solo",
+        "01_Jazz2-110-Bb_solo",
+        "00_BN1-129-Eb_solo",
+        "03_SS2-88-F_solo",
+        "01_Funk3-112-C#_solo",
+        "05_Funk2-108-Eb_solo",
+        "02_SS3-98-C_solo"
+      ]
+    },
+    {
+      "repeat": 10,
+      "order": [
+        "02_Rock2-142-D_solo",
+        "03_Rock1-130-A_solo",
+        "02_Jazz1-130-D_solo",
+        "04_BN3-119-G_solo",
+        "04_SS1-100-C#_solo",
+        "02_SS3-98-C_solo",
+        "01_Rock3-117-Bb_solo",
+        "05_BN2-131-B_solo",
+        "00_Jazz3-137-Eb_solo",
+        "00_BN1-129-Eb_solo",
+        "03_SS2-88-F_solo",
+        "01_Jazz2-110-Bb_solo",
+        "05_Funk2-108-Eb_solo",
+        "00_Funk1-114-Ab_solo",
+        "01_Funk3-112-C#_solo"
+      ]
+    }
+  ],
+  "wall_clock_seconds": 3711.0,
+  "hop_deadline_ms": 8.707482993197278,
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical_cpus": 32,
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "swift-f0": "0.3.0",
+    "onnxruntime": "1.32.0"
+  },
+  "notes": [
+    "Single machine; other processes were not controlled.",
+    "SwiftF0 rolling paths run the runner's own warm-up; official stream has no warm-up, its first push is reported separately as first_push_ms.",
+    "official_stream exec_* statistics are per push over ALL pushes."
+  ]
+}

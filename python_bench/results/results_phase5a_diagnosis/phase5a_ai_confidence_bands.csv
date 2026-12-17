@@ -1,0 +1,811 @@
+track,condition,conf_band,ref_voiced_frames,ai_correct,dsp_correct
+00_BN1-129-Eb_solo,Clean,<0.50,84,56,36
+00_BN1-129-Eb_solo,Clean,0.50-0.55,16,13,11
+00_BN1-129-Eb_solo,Clean,0.55-0.65,30,27,27
+00_BN1-129-Eb_solo,Clean,0.65-0.75,68,64,64
+00_BN1-129-Eb_solo,Clean,0.75-0.90,437,422,405
+00_BN1-129-Eb_solo,Clean,>=0.90,1067,1059,1017
+00_BN1-129-Eb_solo,Soft +12dB (formula),<0.50,70,41,26
+00_BN1-129-Eb_solo,Soft +12dB (formula),0.50-0.55,5,2,4
+00_BN1-129-Eb_solo,Soft +12dB (formula),0.55-0.65,26,19,19
+00_BN1-129-Eb_solo,Soft +12dB (formula),0.65-0.75,48,39,39
+00_BN1-129-Eb_solo,Soft +12dB (formula),0.75-0.90,237,225,215
+00_BN1-129-Eb_solo,Soft +12dB (formula),>=0.90,1316,1306,1259
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),<0.50,72,43,28
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),0.50-0.55,19,19,17
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),0.55-0.65,24,18,18
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),0.65-0.75,61,57,56
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),0.75-0.90,440,425,403
+00_BN1-129-Eb_solo,Soft +12dB (RMS-matched),>=0.90,1086,1079,1040
+00_BN1-129-Eb_solo,Hard +24dB,<0.50,51,25,21
+00_BN1-129-Eb_solo,Hard +24dB,0.50-0.55,8,5,3
+00_BN1-129-Eb_solo,Hard +24dB,0.55-0.65,38,29,28
+00_BN1-129-Eb_solo,Hard +24dB,0.65-0.75,56,48,47
+00_BN1-129-Eb_solo,Hard +24dB,0.75-0.90,380,366,348
+00_BN1-129-Eb_solo,Hard +24dB,>=0.90,1169,1160,1117
+00_BN1-129-Eb_solo,AWGN 20dB,<0.50,84,47,27
+00_BN1-129-Eb_solo,AWGN 20dB,0.50-0.55,16,14,10
+00_BN1-129-Eb_solo,AWGN 20dB,0.55-0.65,66,64,42
+00_BN1-129-Eb_solo,AWGN 20dB,0.65-0.75,139,132,102
+00_BN1-129-Eb_solo,AWGN 20dB,0.75-0.90,527,511,429
+00_BN1-129-Eb_solo,AWGN 20dB,>=0.90,870,864,805
+00_BN1-129-Eb_solo,AWGN 10dB,<0.50,155,125,16
+00_BN1-129-Eb_solo,AWGN 10dB,0.50-0.55,15,12,1
+00_BN1-129-Eb_solo,AWGN 10dB,0.55-0.65,45,38,9
+00_BN1-129-Eb_solo,AWGN 10dB,0.65-0.75,108,102,42
+00_BN1-129-Eb_solo,AWGN 10dB,0.75-0.90,483,464,252
+00_BN1-129-Eb_solo,AWGN 10dB,>=0.90,896,891,641
+00_BN1-129-Eb_solo,AWGN 0dB,<0.50,389,234,4
+00_BN1-129-Eb_solo,AWGN 0dB,0.50-0.55,14,12,2
+00_BN1-129-Eb_solo,AWGN 0dB,0.55-0.65,77,66,8
+00_BN1-129-Eb_solo,AWGN 0dB,0.65-0.75,136,127,27
+00_BN1-129-Eb_solo,AWGN 0dB,0.75-0.90,374,349,117
+00_BN1-129-Eb_solo,AWGN 0dB,>=0.90,712,704,312
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,<0.50,51,30,10
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,0.50-0.55,14,9,5
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,0.55-0.65,43,34,24
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,0.65-0.75,68,62,47
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,0.75-0.90,414,399,253
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 10dB,>=0.90,1112,1102,923
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,<0.50,202,150,1
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,0.50-0.55,17,11,1
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,0.55-0.65,66,55,6
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,0.65-0.75,61,52,5
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,0.75-0.90,429,406,120
+00_BN1-129-Eb_solo,Hard +24dB + AWGN 0dB,>=0.90,927,920,419
+01_Funk3-112-C#_solo,Clean,<0.50,265,116,75
+01_Funk3-112-C#_solo,Clean,0.50-0.55,21,13,4
+01_Funk3-112-C#_solo,Clean,0.55-0.65,76,55,39
+01_Funk3-112-C#_solo,Clean,0.65-0.75,152,119,90
+01_Funk3-112-C#_solo,Clean,0.75-0.90,597,550,507
+01_Funk3-112-C#_solo,Clean,>=0.90,952,924,907
+01_Funk3-112-C#_solo,Soft +12dB (formula),<0.50,191,72,39
+01_Funk3-112-C#_solo,Soft +12dB (formula),0.50-0.55,19,8,4
+01_Funk3-112-C#_solo,Soft +12dB (formula),0.55-0.65,77,43,29
+01_Funk3-112-C#_solo,Soft +12dB (formula),0.65-0.75,92,61,41
+01_Funk3-112-C#_solo,Soft +12dB (formula),0.75-0.90,555,485,431
+01_Funk3-112-C#_solo,Soft +12dB (formula),>=0.90,1129,1091,1079
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),<0.50,243,105,61
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),0.50-0.55,32,20,14
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),0.55-0.65,61,37,18
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),0.65-0.75,127,106,83
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),0.75-0.90,602,535,486
+01_Funk3-112-C#_solo,Soft +12dB (RMS-matched),>=0.90,998,971,961
+01_Funk3-112-C#_solo,Hard +24dB,<0.50,208,78,42
+01_Funk3-112-C#_solo,Hard +24dB,0.50-0.55,36,20,13
+01_Funk3-112-C#_solo,Hard +24dB,0.55-0.65,66,44,33
+01_Funk3-112-C#_solo,Hard +24dB,0.65-0.75,136,96,92
+01_Funk3-112-C#_solo,Hard +24dB,0.75-0.90,448,365,321
+01_Funk3-112-C#_solo,Hard +24dB,>=0.90,1169,1136,1111
+01_Funk3-112-C#_solo,AWGN 20dB,<0.50,249,115,45
+01_Funk3-112-C#_solo,AWGN 20dB,0.50-0.55,36,23,17
+01_Funk3-112-C#_solo,AWGN 20dB,0.55-0.65,101,65,39
+01_Funk3-112-C#_solo,AWGN 20dB,0.65-0.75,202,168,141
+01_Funk3-112-C#_solo,AWGN 20dB,0.75-0.90,668,623,585
+01_Funk3-112-C#_solo,AWGN 20dB,>=0.90,807,783,775
+01_Funk3-112-C#_solo,AWGN 10dB,<0.50,223,87,28
+01_Funk3-112-C#_solo,AWGN 10dB,0.50-0.55,36,19,9
+01_Funk3-112-C#_solo,AWGN 10dB,0.55-0.65,97,64,37
+01_Funk3-112-C#_solo,AWGN 10dB,0.65-0.75,201,162,115
+01_Funk3-112-C#_solo,AWGN 10dB,0.75-0.90,577,521,461
+01_Funk3-112-C#_solo,AWGN 10dB,>=0.90,929,903,872
+01_Funk3-112-C#_solo,AWGN 0dB,<0.50,236,93,7
+01_Funk3-112-C#_solo,AWGN 0dB,0.50-0.55,36,23,2
+01_Funk3-112-C#_solo,AWGN 0dB,0.55-0.65,99,74,26
+01_Funk3-112-C#_solo,AWGN 0dB,0.65-0.75,136,89,43
+01_Funk3-112-C#_solo,AWGN 0dB,0.75-0.90,429,372,243
+01_Funk3-112-C#_solo,AWGN 0dB,>=0.90,1127,1084,762
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,<0.50,188,83,21
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,0.50-0.55,45,26,18
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,0.55-0.65,79,54,28
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,0.65-0.75,151,104,88
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,0.75-0.90,467,383,339
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 10dB,>=0.90,1133,1100,1070
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,<0.50,172,75,11
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,0.50-0.55,26,13,8
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,0.55-0.65,80,47,27
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,0.65-0.75,139,93,66
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,0.75-0.90,404,324,205
+01_Funk3-112-C#_solo,Hard +24dB + AWGN 0dB,>=0.90,1242,1182,790
+02_Jazz1-130-D_solo,Clean,<0.50,83,22,13
+02_Jazz1-130-D_solo,Clean,0.50-0.55,4,0,2
+02_Jazz1-130-D_solo,Clean,0.55-0.65,10,3,4
+02_Jazz1-130-D_solo,Clean,0.65-0.75,14,7,7
+02_Jazz1-130-D_solo,Clean,0.75-0.90,74,56,37
+02_Jazz1-130-D_solo,Clean,>=0.90,421,406,383
+02_Jazz1-130-D_solo,Soft +12dB (formula),<0.50,39,12,6
+02_Jazz1-130-D_solo,Soft +12dB (formula),0.50-0.55,12,4,4
+02_Jazz1-130-D_solo,Soft +12dB (formula),0.55-0.65,27,10,4
+02_Jazz1-130-D_solo,Soft +12dB (formula),0.65-0.75,18,4,4
+02_Jazz1-130-D_solo,Soft +12dB (formula),0.75-0.90,48,28,18
+02_Jazz1-130-D_solo,Soft +12dB (formula),>=0.90,462,438,413
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),<0.50,78,20,13
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),0.50-0.55,4,0,1
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),0.55-0.65,8,4,3
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),0.65-0.75,17,6,8
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),0.75-0.90,70,51,33
+02_Jazz1-130-D_solo,Soft +12dB (RMS-matched),>=0.90,429,412,391
+02_Jazz1-130-D_solo,Hard +24dB,<0.50,58,16,13
+02_Jazz1-130-D_solo,Hard +24dB,0.50-0.55,14,5,0
+02_Jazz1-130-D_solo,Hard +24dB,0.55-0.65,30,13,13
+02_Jazz1-130-D_solo,Hard +24dB,0.65-0.75,31,10,8
+02_Jazz1-130-D_solo,Hard +24dB,0.75-0.90,67,52,37
+02_Jazz1-130-D_solo,Hard +24dB,>=0.90,406,383,373
+02_Jazz1-130-D_solo,AWGN 20dB,<0.50,65,16,16
+02_Jazz1-130-D_solo,AWGN 20dB,0.50-0.55,5,1,0
+02_Jazz1-130-D_solo,AWGN 20dB,0.55-0.65,20,9,4
+02_Jazz1-130-D_solo,AWGN 20dB,0.65-0.75,23,5,3
+02_Jazz1-130-D_solo,AWGN 20dB,0.75-0.90,67,45,28
+02_Jazz1-130-D_solo,AWGN 20dB,>=0.90,426,412,385
+02_Jazz1-130-D_solo,AWGN 10dB,<0.50,79,12,8
+02_Jazz1-130-D_solo,AWGN 10dB,0.50-0.55,2,1,1
+02_Jazz1-130-D_solo,AWGN 10dB,0.55-0.65,20,6,3
+02_Jazz1-130-D_solo,AWGN 10dB,0.65-0.75,42,30,4
+02_Jazz1-130-D_solo,AWGN 10dB,0.75-0.90,78,57,32
+02_Jazz1-130-D_solo,AWGN 10dB,>=0.90,385,369,349
+02_Jazz1-130-D_solo,AWGN 0dB,<0.50,129,53,0
+02_Jazz1-130-D_solo,AWGN 0dB,0.50-0.55,12,3,0
+02_Jazz1-130-D_solo,AWGN 0dB,0.55-0.65,27,10,3
+02_Jazz1-130-D_solo,AWGN 0dB,0.65-0.75,27,10,5
+02_Jazz1-130-D_solo,AWGN 0dB,0.75-0.90,47,35,13
+02_Jazz1-130-D_solo,AWGN 0dB,>=0.90,364,342,249
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,<0.50,60,5,14
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,0.50-0.55,15,1,4
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,0.55-0.65,24,8,7
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,0.65-0.75,36,19,9
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,0.75-0.90,67,45,35
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 10dB,>=0.90,404,387,350
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,<0.50,40,22,0
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,0.50-0.55,15,4,4
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,0.55-0.65,44,5,4
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,0.65-0.75,44,12,4
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,0.75-0.90,77,44,32
+02_Jazz1-130-D_solo,Hard +24dB + AWGN 0dB,>=0.90,386,361,287
+03_Rock1-130-A_solo,Clean,<0.50,131,44,23
+03_Rock1-130-A_solo,Clean,0.50-0.55,20,16,13
+03_Rock1-130-A_solo,Clean,0.55-0.65,45,31,21
+03_Rock1-130-A_solo,Clean,0.65-0.75,56,39,23
+03_Rock1-130-A_solo,Clean,0.75-0.90,375,311,283
+03_Rock1-130-A_solo,Clean,>=0.90,1973,1932,1898
+03_Rock1-130-A_solo,Soft +12dB (formula),<0.50,111,32,21
+03_Rock1-130-A_solo,Soft +12dB (formula),0.50-0.55,11,5,3
+03_Rock1-130-A_solo,Soft +12dB (formula),0.55-0.65,28,14,8
+03_Rock1-130-A_solo,Soft +12dB (formula),0.65-0.75,55,45,29
+03_Rock1-130-A_solo,Soft +12dB (formula),0.75-0.90,292,215,182
+03_Rock1-130-A_solo,Soft +12dB (formula),>=0.90,2103,2056,2021
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),<0.50,125,38,26
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),0.50-0.55,11,8,4
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),0.55-0.65,45,32,20
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),0.65-0.75,63,45,28
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),0.75-0.90,347,275,242
+03_Rock1-130-A_solo,Soft +12dB (RMS-matched),>=0.90,2009,1973,1944
+03_Rock1-130-A_solo,Hard +24dB,<0.50,115,31,21
+03_Rock1-130-A_solo,Hard +24dB,0.50-0.55,10,2,0
+03_Rock1-130-A_solo,Hard +24dB,0.55-0.65,50,33,18
+03_Rock1-130-A_solo,Hard +24dB,0.65-0.75,67,44,24
+03_Rock1-130-A_solo,Hard +24dB,0.75-0.90,312,225,197
+03_Rock1-130-A_solo,Hard +24dB,>=0.90,2046,2000,1985
+03_Rock1-130-A_solo,AWGN 20dB,<0.50,140,44,21
+03_Rock1-130-A_solo,AWGN 20dB,0.50-0.55,22,20,13
+03_Rock1-130-A_solo,AWGN 20dB,0.55-0.65,43,22,12
+03_Rock1-130-A_solo,AWGN 20dB,0.65-0.75,78,63,45
+03_Rock1-130-A_solo,AWGN 20dB,0.75-0.90,352,297,259
+03_Rock1-130-A_solo,AWGN 20dB,>=0.90,1965,1929,1896
+03_Rock1-130-A_solo,AWGN 10dB,<0.50,137,40,15
+03_Rock1-130-A_solo,AWGN 10dB,0.50-0.55,12,7,4
+03_Rock1-130-A_solo,AWGN 10dB,0.55-0.65,36,19,11
+03_Rock1-130-A_solo,AWGN 10dB,0.65-0.75,93,66,33
+03_Rock1-130-A_solo,AWGN 10dB,0.75-0.90,310,250,213
+03_Rock1-130-A_solo,AWGN 10dB,>=0.90,2012,1973,1852
+03_Rock1-130-A_solo,AWGN 0dB,<0.50,162,35,2
+03_Rock1-130-A_solo,AWGN 0dB,0.50-0.55,17,10,4
+03_Rock1-130-A_solo,AWGN 0dB,0.55-0.65,54,29,11
+03_Rock1-130-A_solo,AWGN 0dB,0.65-0.75,84,52,26
+03_Rock1-130-A_solo,AWGN 0dB,0.75-0.90,276,222,128
+03_Rock1-130-A_solo,AWGN 0dB,>=0.90,2007,1969,1468
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,<0.50,111,21,13
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,0.50-0.55,17,8,9
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,0.55-0.65,36,21,10
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,0.65-0.75,73,48,23
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,0.75-0.90,279,208,157
+03_Rock1-130-A_solo,Hard +24dB + AWGN 10dB,>=0.90,2084,2038,2001
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,<0.50,105,15,5
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,0.50-0.55,10,4,1
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,0.55-0.65,39,10,10
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,0.65-0.75,52,26,15
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,0.75-0.90,246,188,123
+03_Rock1-130-A_solo,Hard +24dB + AWGN 0dB,>=0.90,2148,2099,1586
+04_SS1-100-C#_solo,Clean,<0.50,120,43,14
+04_SS1-100-C#_solo,Clean,0.50-0.55,16,9,2
+04_SS1-100-C#_solo,Clean,0.55-0.65,43,38,22
+04_SS1-100-C#_solo,Clean,0.65-0.75,86,65,53
+04_SS1-100-C#_solo,Clean,0.75-0.90,791,731,662
+04_SS1-100-C#_solo,Clean,>=0.90,1594,1584,1559
+04_SS1-100-C#_solo,Soft +12dB (formula),<0.50,105,34,7
+04_SS1-100-C#_solo,Soft +12dB (formula),0.50-0.55,4,3,1
+04_SS1-100-C#_solo,Soft +12dB (formula),0.55-0.65,38,19,11
+04_SS1-100-C#_solo,Soft +12dB (formula),0.65-0.75,71,50,43
+04_SS1-100-C#_solo,Soft +12dB (formula),0.75-0.90,403,345,306
+04_SS1-100-C#_solo,Soft +12dB (formula),>=0.90,2029,2009,1944
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),<0.50,115,40,13
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),0.50-0.55,10,4,1
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),0.55-0.65,50,39,23
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),0.65-0.75,92,70,56
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),0.75-0.90,695,641,572
+04_SS1-100-C#_solo,Soft +12dB (RMS-matched),>=0.90,1688,1677,1647
+04_SS1-100-C#_solo,Hard +24dB,<0.50,107,37,7
+04_SS1-100-C#_solo,Hard +24dB,0.50-0.55,13,4,1
+04_SS1-100-C#_solo,Hard +24dB,0.55-0.65,32,22,12
+04_SS1-100-C#_solo,Hard +24dB,0.65-0.75,63,45,27
+04_SS1-100-C#_solo,Hard +24dB,0.75-0.90,555,501,402
+04_SS1-100-C#_solo,Hard +24dB,>=0.90,1880,1867,1836
+04_SS1-100-C#_solo,AWGN 20dB,<0.50,136,53,11
+04_SS1-100-C#_solo,AWGN 20dB,0.50-0.55,14,13,5
+04_SS1-100-C#_solo,AWGN 20dB,0.55-0.65,39,31,14
+04_SS1-100-C#_solo,AWGN 20dB,0.65-0.75,66,45,34
+04_SS1-100-C#_solo,AWGN 20dB,0.75-0.90,951,898,788
+04_SS1-100-C#_solo,AWGN 20dB,>=0.90,1444,1430,1404
+04_SS1-100-C#_solo,AWGN 10dB,<0.50,122,48,6
+04_SS1-100-C#_solo,AWGN 10dB,0.50-0.55,6,4,0
+04_SS1-100-C#_solo,AWGN 10dB,0.55-0.65,46,26,14
+04_SS1-100-C#_solo,AWGN 10dB,0.65-0.75,74,57,30
+04_SS1-100-C#_solo,AWGN 10dB,0.75-0.90,534,490,283
+04_SS1-100-C#_solo,AWGN 10dB,>=0.90,1868,1853,1252
+04_SS1-100-C#_solo,AWGN 0dB,<0.50,197,115,1
+04_SS1-100-C#_solo,AWGN 0dB,0.50-0.55,21,16,1
+04_SS1-100-C#_solo,AWGN 0dB,0.55-0.65,46,34,3
+04_SS1-100-C#_solo,AWGN 0dB,0.65-0.75,81,62,14
+04_SS1-100-C#_solo,AWGN 0dB,0.75-0.90,420,380,155
+04_SS1-100-C#_solo,AWGN 0dB,>=0.90,1885,1870,780
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,<0.50,90,24,3
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,0.50-0.55,13,6,0
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,0.55-0.65,36,21,10
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,0.65-0.75,50,32,22
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,0.75-0.90,468,424,247
+04_SS1-100-C#_solo,Hard +24dB + AWGN 10dB,>=0.90,1993,1970,1754
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,<0.50,114,36,3
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,0.50-0.55,15,9,1
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,0.55-0.65,36,18,10
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,0.65-0.75,54,31,7
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,0.75-0.90,321,270,111
+04_SS1-100-C#_solo,Hard +24dB + AWGN 0dB,>=0.90,2110,2091,927
+05_BN2-131-B_solo,Clean,<0.50,223,106,62
+05_BN2-131-B_solo,Clean,0.50-0.55,24,15,11
+05_BN2-131-B_solo,Clean,0.55-0.65,63,42,22
+05_BN2-131-B_solo,Clean,0.65-0.75,108,93,65
+05_BN2-131-B_solo,Clean,0.75-0.90,688,639,572
+05_BN2-131-B_solo,Clean,>=0.90,1906,1861,1824
+05_BN2-131-B_solo,Soft +12dB (formula),<0.50,146,60,32
+05_BN2-131-B_solo,Soft +12dB (formula),0.50-0.55,17,7,7
+05_BN2-131-B_solo,Soft +12dB (formula),0.55-0.65,62,40,22
+05_BN2-131-B_solo,Soft +12dB (formula),0.65-0.75,80,52,24
+05_BN2-131-B_solo,Soft +12dB (formula),0.75-0.90,282,244,179
+05_BN2-131-B_solo,Soft +12dB (formula),>=0.90,2425,2359,2301
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),<0.50,195,84,51
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),0.50-0.55,27,24,7
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),0.55-0.65,71,44,28
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),0.65-0.75,84,64,37
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),0.75-0.90,550,498,455
+05_BN2-131-B_solo,Soft +12dB (RMS-matched),>=0.90,2085,2038,1987
+05_BN2-131-B_solo,Hard +24dB,<0.50,173,78,32
+05_BN2-131-B_solo,Hard +24dB,0.50-0.55,34,20,11
+05_BN2-131-B_solo,Hard +24dB,0.55-0.65,70,46,26
+05_BN2-131-B_solo,Hard +24dB,0.65-0.75,86,63,43
+05_BN2-131-B_solo,Hard +24dB,0.75-0.90,399,360,297
+05_BN2-131-B_solo,Hard +24dB,>=0.90,2250,2199,2139
+05_BN2-131-B_solo,AWGN 20dB,<0.50,218,98,38
+05_BN2-131-B_solo,AWGN 20dB,0.50-0.55,31,26,10
+05_BN2-131-B_solo,AWGN 20dB,0.55-0.65,80,66,51
+05_BN2-131-B_solo,AWGN 20dB,0.65-0.75,94,66,43
+05_BN2-131-B_solo,AWGN 20dB,0.75-0.90,663,609,504
+05_BN2-131-B_solo,AWGN 20dB,>=0.90,1926,1886,1754
+05_BN2-131-B_solo,AWGN 10dB,<0.50,237,109,20
+05_BN2-131-B_solo,AWGN 10dB,0.50-0.55,35,28,6
+05_BN2-131-B_solo,AWGN 10dB,0.55-0.65,95,58,20
+05_BN2-131-B_solo,AWGN 10dB,0.65-0.75,107,79,23
+05_BN2-131-B_solo,AWGN 10dB,0.75-0.90,466,404,204
+05_BN2-131-B_solo,AWGN 10dB,>=0.90,2072,2023,1239
+05_BN2-131-B_solo,AWGN 0dB,<0.50,546,232,4
+05_BN2-131-B_solo,AWGN 0dB,0.50-0.55,51,37,6
+05_BN2-131-B_solo,AWGN 0dB,0.55-0.65,99,80,5
+05_BN2-131-B_solo,AWGN 0dB,0.65-0.75,156,138,8
+05_BN2-131-B_solo,AWGN 0dB,0.75-0.90,468,427,62
+05_BN2-131-B_solo,AWGN 0dB,>=0.90,1692,1641,530
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,<0.50,158,62,14
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,0.50-0.55,44,29,11
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,0.55-0.65,59,27,11
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,0.65-0.75,107,76,52
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,0.75-0.90,380,332,234
+05_BN2-131-B_solo,Hard +24dB + AWGN 10dB,>=0.90,2264,2214,2004
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,<0.50,226,90,10
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,0.50-0.55,35,26,7
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,0.55-0.65,99,49,10
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,0.65-0.75,103,65,16
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,0.75-0.90,334,275,79
+05_BN2-131-B_solo,Hard +24dB + AWGN 0dB,>=0.90,2215,2154,723
+00_Funk1-114-Ab_solo,Clean,<0.50,645,494,346
+00_Funk1-114-Ab_solo,Clean,0.50-0.55,36,14,14
+00_Funk1-114-Ab_solo,Clean,0.55-0.65,66,49,46
+00_Funk1-114-Ab_solo,Clean,0.65-0.75,122,104,93
+00_Funk1-114-Ab_solo,Clean,0.75-0.90,785,721,674
+00_Funk1-114-Ab_solo,Clean,>=0.90,2042,2010,1962
+00_Funk1-114-Ab_solo,Soft +12dB (formula),<0.50,226,108,71
+00_Funk1-114-Ab_solo,Soft +12dB (formula),0.50-0.55,25,15,10
+00_Funk1-114-Ab_solo,Soft +12dB (formula),0.55-0.65,80,60,27
+00_Funk1-114-Ab_solo,Soft +12dB (formula),0.65-0.75,123,89,67
+00_Funk1-114-Ab_solo,Soft +12dB (formula),0.75-0.90,591,524,460
+00_Funk1-114-Ab_solo,Soft +12dB (formula),>=0.90,2651,2588,2498
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),<0.50,568,416,288
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),0.50-0.55,48,25,25
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),0.55-0.65,55,44,44
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),0.65-0.75,115,92,84
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),0.75-0.90,750,686,636
+00_Funk1-114-Ab_solo,Soft +12dB (RMS-matched),>=0.90,2160,2125,2056
+00_Funk1-114-Ab_solo,Hard +24dB,<0.50,402,257,166
+00_Funk1-114-Ab_solo,Hard +24dB,0.50-0.55,38,19,18
+00_Funk1-114-Ab_solo,Hard +24dB,0.55-0.65,68,52,50
+00_Funk1-114-Ab_solo,Hard +24dB,0.65-0.75,110,87,81
+00_Funk1-114-Ab_solo,Hard +24dB,0.75-0.90,572,529,469
+00_Funk1-114-Ab_solo,Hard +24dB,>=0.90,2506,2431,2340
+00_Funk1-114-Ab_solo,AWGN 20dB,<0.50,395,204,69
+00_Funk1-114-Ab_solo,AWGN 20dB,0.50-0.55,34,24,21
+00_Funk1-114-Ab_solo,AWGN 20dB,0.55-0.65,131,113,54
+00_Funk1-114-Ab_solo,AWGN 20dB,0.65-0.75,222,201,134
+00_Funk1-114-Ab_solo,AWGN 20dB,0.75-0.90,987,896,778
+00_Funk1-114-Ab_solo,AWGN 20dB,>=0.90,1927,1914,1886
+00_Funk1-114-Ab_solo,AWGN 10dB,<0.50,536,210,48
+00_Funk1-114-Ab_solo,AWGN 10dB,0.50-0.55,42,26,12
+00_Funk1-114-Ab_solo,AWGN 10dB,0.55-0.65,103,84,45
+00_Funk1-114-Ab_solo,AWGN 10dB,0.65-0.75,157,139,60
+00_Funk1-114-Ab_solo,AWGN 10dB,0.75-0.90,767,698,460
+00_Funk1-114-Ab_solo,AWGN 10dB,>=0.90,2091,2059,1444
+00_Funk1-114-Ab_solo,AWGN 0dB,<0.50,856,329,22
+00_Funk1-114-Ab_solo,AWGN 0dB,0.50-0.55,36,23,8
+00_Funk1-114-Ab_solo,AWGN 0dB,0.55-0.65,103,77,15
+00_Funk1-114-Ab_solo,AWGN 0dB,0.65-0.75,129,111,35
+00_Funk1-114-Ab_solo,AWGN 0dB,0.75-0.90,528,483,180
+00_Funk1-114-Ab_solo,AWGN 0dB,>=0.90,2044,1999,834
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,<0.50,303,87,32
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,0.50-0.55,62,43,17
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,0.55-0.65,112,84,49
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,0.65-0.75,144,107,49
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,0.75-0.90,682,639,455
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 10dB,>=0.90,2393,2314,2075
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,<0.50,523,235,5
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,0.50-0.55,46,30,9
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,0.55-0.65,119,89,27
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,0.65-0.75,108,80,21
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,0.75-0.90,485,429,202
+00_Funk1-114-Ab_solo,Hard +24dB + AWGN 0dB,>=0.90,2415,2352,1016
+01_Jazz2-110-Bb_solo,Clean,<0.50,312,134,64
+01_Jazz2-110-Bb_solo,Clean,0.50-0.55,52,36,27
+01_Jazz2-110-Bb_solo,Clean,0.55-0.65,91,46,34
+01_Jazz2-110-Bb_solo,Clean,0.65-0.75,202,156,128
+01_Jazz2-110-Bb_solo,Clean,0.75-0.90,847,785,689
+01_Jazz2-110-Bb_solo,Clean,>=0.90,2199,2163,2143
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),<0.50,230,95,38
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),0.50-0.55,35,18,11
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),0.55-0.65,95,53,35
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),0.65-0.75,146,94,66
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),0.75-0.90,537,479,402
+01_Jazz2-110-Bb_solo,Soft +12dB (formula),>=0.90,2660,2607,2535
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),<0.50,292,127,60
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),0.50-0.55,47,27,8
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),0.55-0.65,97,57,45
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),0.65-0.75,166,123,96
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),0.75-0.90,852,797,691
+01_Jazz2-110-Bb_solo,Soft +12dB (RMS-matched),>=0.90,2249,2209,2187
+01_Jazz2-110-Bb_solo,Hard +24dB,<0.50,282,101,68
+01_Jazz2-110-Bb_solo,Hard +24dB,0.50-0.55,30,16,9
+01_Jazz2-110-Bb_solo,Hard +24dB,0.55-0.65,112,72,49
+01_Jazz2-110-Bb_solo,Hard +24dB,0.65-0.75,192,134,91
+01_Jazz2-110-Bb_solo,Hard +24dB,0.75-0.90,743,633,555
+01_Jazz2-110-Bb_solo,Hard +24dB,>=0.90,2344,2308,2241
+01_Jazz2-110-Bb_solo,AWGN 20dB,<0.50,312,119,65
+01_Jazz2-110-Bb_solo,AWGN 20dB,0.50-0.55,44,28,19
+01_Jazz2-110-Bb_solo,AWGN 20dB,0.55-0.65,128,81,69
+01_Jazz2-110-Bb_solo,AWGN 20dB,0.65-0.75,271,204,145
+01_Jazz2-110-Bb_solo,AWGN 20dB,0.75-0.90,1232,1179,1102
+01_Jazz2-110-Bb_solo,AWGN 20dB,>=0.90,1716,1688,1675
+01_Jazz2-110-Bb_solo,AWGN 10dB,<0.50,250,81,30
+01_Jazz2-110-Bb_solo,AWGN 10dB,0.50-0.55,44,36,6
+01_Jazz2-110-Bb_solo,AWGN 10dB,0.55-0.65,118,75,36
+01_Jazz2-110-Bb_solo,AWGN 10dB,0.65-0.75,233,174,119
+01_Jazz2-110-Bb_solo,AWGN 10dB,0.75-0.90,1031,958,812
+01_Jazz2-110-Bb_solo,AWGN 10dB,>=0.90,2027,1996,1809
+01_Jazz2-110-Bb_solo,AWGN 0dB,<0.50,272,86,3
+01_Jazz2-110-Bb_solo,AWGN 0dB,0.50-0.55,31,21,2
+01_Jazz2-110-Bb_solo,AWGN 0dB,0.55-0.65,121,83,15
+01_Jazz2-110-Bb_solo,AWGN 0dB,0.65-0.75,168,107,33
+01_Jazz2-110-Bb_solo,AWGN 0dB,0.75-0.90,786,687,359
+01_Jazz2-110-Bb_solo,AWGN 0dB,>=0.90,2325,2279,1322
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,<0.50,207,50,27
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,0.50-0.55,41,20,8
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,0.55-0.65,114,66,45
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,0.65-0.75,199,129,84
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,0.75-0.90,940,817,691
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 10dB,>=0.90,2202,2164,2110
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,<0.50,194,43,8
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,0.50-0.55,18,5,4
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,0.55-0.65,103,45,19
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,0.65-0.75,143,87,25
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,0.75-0.90,711,583,334
+01_Jazz2-110-Bb_solo,Hard +24dB + AWGN 0dB,>=0.90,2534,2486,1399
+02_Rock2-142-D_solo,Clean,<0.50,274,114,59
+02_Rock2-142-D_solo,Clean,0.50-0.55,45,11,8
+02_Rock2-142-D_solo,Clean,0.55-0.65,85,37,23
+02_Rock2-142-D_solo,Clean,0.65-0.75,96,69,48
+02_Rock2-142-D_solo,Clean,0.75-0.90,642,559,492
+02_Rock2-142-D_solo,Clean,>=0.90,3076,3047,2976
+02_Rock2-142-D_solo,Soft +12dB (formula),<0.50,238,85,45
+02_Rock2-142-D_solo,Soft +12dB (formula),0.50-0.55,25,10,9
+02_Rock2-142-D_solo,Soft +12dB (formula),0.55-0.65,72,35,13
+02_Rock2-142-D_solo,Soft +12dB (formula),0.65-0.75,110,47,35
+02_Rock2-142-D_solo,Soft +12dB (formula),0.75-0.90,451,342,285
+02_Rock2-142-D_solo,Soft +12dB (formula),>=0.90,3322,3269,3232
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),<0.50,267,101,56
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),0.50-0.55,27,13,4
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),0.55-0.65,92,40,25
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),0.65-0.75,103,50,38
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),0.75-0.90,548,452,370
+02_Rock2-142-D_solo,Soft +12dB (RMS-matched),>=0.90,3181,3143,3126
+02_Rock2-142-D_solo,Hard +24dB,<0.50,267,75,37
+02_Rock2-142-D_solo,Hard +24dB,0.50-0.55,28,11,9
+02_Rock2-142-D_solo,Hard +24dB,0.55-0.65,58,18,14
+02_Rock2-142-D_solo,Hard +24dB,0.65-0.75,78,36,33
+02_Rock2-142-D_solo,Hard +24dB,0.75-0.90,386,241,226
+02_Rock2-142-D_solo,Hard +24dB,>=0.90,3401,3320,3307
+02_Rock2-142-D_solo,AWGN 20dB,<0.50,264,98,44
+02_Rock2-142-D_solo,AWGN 20dB,0.50-0.55,30,15,11
+02_Rock2-142-D_solo,AWGN 20dB,0.55-0.65,102,40,19
+02_Rock2-142-D_solo,AWGN 20dB,0.65-0.75,156,107,66
+02_Rock2-142-D_solo,AWGN 20dB,0.75-0.90,650,571,485
+02_Rock2-142-D_solo,AWGN 20dB,>=0.90,3016,2987,2938
+02_Rock2-142-D_solo,AWGN 10dB,<0.50,278,98,27
+02_Rock2-142-D_solo,AWGN 10dB,0.50-0.55,72,27,6
+02_Rock2-142-D_solo,AWGN 10dB,0.55-0.65,108,38,8
+02_Rock2-142-D_solo,AWGN 10dB,0.65-0.75,94,53,35
+02_Rock2-142-D_solo,AWGN 10dB,0.75-0.90,480,393,317
+02_Rock2-142-D_solo,AWGN 10dB,>=0.90,3186,3149,2624
+02_Rock2-142-D_solo,AWGN 0dB,<0.50,384,154,11
+02_Rock2-142-D_solo,AWGN 0dB,0.50-0.55,37,25,3
+02_Rock2-142-D_solo,AWGN 0dB,0.55-0.65,125,49,5
+02_Rock2-142-D_solo,AWGN 0dB,0.65-0.75,146,85,7
+02_Rock2-142-D_solo,AWGN 0dB,0.75-0.90,549,467,139
+02_Rock2-142-D_solo,AWGN 0dB,>=0.90,2977,2926,1528
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,<0.50,220,56,18
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,0.50-0.55,21,6,8
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,0.55-0.65,72,22,13
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,0.65-0.75,96,35,26
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,0.75-0.90,355,229,204
+02_Rock2-142-D_solo,Hard +24dB + AWGN 10dB,>=0.90,3454,3355,3260
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,<0.50,201,54,11
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,0.50-0.55,29,5,2
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,0.55-0.65,66,19,9
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,0.65-0.75,88,24,11
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,0.75-0.90,474,314,208
+02_Rock2-142-D_solo,Hard +24dB + AWGN 0dB,>=0.90,3360,3272,2012
+03_SS2-88-F_solo,Clean,<0.50,346,126,65
+03_SS2-88-F_solo,Clean,0.50-0.55,27,14,7
+03_SS2-88-F_solo,Clean,0.55-0.65,89,54,37
+03_SS2-88-F_solo,Clean,0.65-0.75,128,97,68
+03_SS2-88-F_solo,Clean,0.75-0.90,941,876,850
+03_SS2-88-F_solo,Clean,>=0.90,3989,3931,3914
+03_SS2-88-F_solo,Soft +12dB (formula),<0.50,261,71,36
+03_SS2-88-F_solo,Soft +12dB (formula),0.50-0.55,31,10,4
+03_SS2-88-F_solo,Soft +12dB (formula),0.55-0.65,76,52,27
+03_SS2-88-F_solo,Soft +12dB (formula),0.65-0.75,125,79,58
+03_SS2-88-F_solo,Soft +12dB (formula),0.75-0.90,608,525,474
+03_SS2-88-F_solo,Soft +12dB (formula),>=0.90,4419,4355,4338
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),<0.50,327,103,58
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),0.50-0.55,30,19,4
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),0.55-0.65,85,52,40
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),0.65-0.75,137,106,72
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),0.75-0.90,925,849,812
+03_SS2-88-F_solo,Soft +12dB (RMS-matched),>=0.90,4016,3966,3951
+03_SS2-88-F_solo,Hard +24dB,<0.50,290,85,41
+03_SS2-88-F_solo,Hard +24dB,0.50-0.55,44,28,15
+03_SS2-88-F_solo,Hard +24dB,0.55-0.65,71,49,25
+03_SS2-88-F_solo,Hard +24dB,0.65-0.75,109,66,47
+03_SS2-88-F_solo,Hard +24dB,0.75-0.90,698,610,552
+03_SS2-88-F_solo,Hard +24dB,>=0.90,4308,4258,4222
+03_SS2-88-F_solo,AWGN 20dB,<0.50,340,95,52
+03_SS2-88-F_solo,AWGN 20dB,0.50-0.55,37,28,12
+03_SS2-88-F_solo,AWGN 20dB,0.55-0.65,85,48,20
+03_SS2-88-F_solo,AWGN 20dB,0.65-0.75,159,127,77
+03_SS2-88-F_solo,AWGN 20dB,0.75-0.90,1227,1161,1123
+03_SS2-88-F_solo,AWGN 20dB,>=0.90,3672,3615,3590
+03_SS2-88-F_solo,AWGN 10dB,<0.50,330,109,25
+03_SS2-88-F_solo,AWGN 10dB,0.50-0.55,21,9,3
+03_SS2-88-F_solo,AWGN 10dB,0.55-0.65,72,34,9
+03_SS2-88-F_solo,AWGN 10dB,0.65-0.75,133,96,52
+03_SS2-88-F_solo,AWGN 10dB,0.75-0.90,748,663,592
+03_SS2-88-F_solo,AWGN 10dB,>=0.90,4216,4163,3640
+03_SS2-88-F_solo,AWGN 0dB,<0.50,420,158,1
+03_SS2-88-F_solo,AWGN 0dB,0.50-0.55,25,15,0
+03_SS2-88-F_solo,AWGN 0dB,0.55-0.65,58,37,7
+03_SS2-88-F_solo,AWGN 0dB,0.65-0.75,174,133,45
+03_SS2-88-F_solo,AWGN 0dB,0.75-0.90,798,714,441
+03_SS2-88-F_solo,AWGN 0dB,>=0.90,4045,3988,2915
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,<0.50,275,74,32
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,0.50-0.55,35,24,6
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,0.55-0.65,66,30,17
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,0.65-0.75,115,81,29
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,0.75-0.90,588,493,417
+03_SS2-88-F_solo,Hard +24dB + AWGN 10dB,>=0.90,4441,4385,4252
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,<0.50,292,98,5
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,0.50-0.55,38,23,3
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,0.55-0.65,65,31,5
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,0.65-0.75,110,64,38
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,0.75-0.90,539,441,293
+03_SS2-88-F_solo,Hard +24dB + AWGN 0dB,>=0.90,4476,4417,3114
+04_BN3-119-G_solo,Clean,<0.50,187,80,61
+04_BN3-119-G_solo,Clean,0.50-0.55,24,12,9
+04_BN3-119-G_solo,Clean,0.55-0.65,68,41,42
+04_BN3-119-G_solo,Clean,0.65-0.75,117,84,81
+04_BN3-119-G_solo,Clean,0.75-0.90,698,604,593
+04_BN3-119-G_solo,Clean,>=0.90,3214,3162,3111
+04_BN3-119-G_solo,Soft +12dB (formula),<0.50,122,41,23
+04_BN3-119-G_solo,Soft +12dB (formula),0.50-0.55,23,12,6
+04_BN3-119-G_solo,Soft +12dB (formula),0.55-0.65,40,23,19
+04_BN3-119-G_solo,Soft +12dB (formula),0.65-0.75,74,36,33
+04_BN3-119-G_solo,Soft +12dB (formula),0.75-0.90,349,249,252
+04_BN3-119-G_solo,Soft +12dB (formula),>=0.90,3700,3627,3560
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),<0.50,157,56,35
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),0.50-0.55,18,13,9
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),0.55-0.65,55,37,32
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),0.65-0.75,98,60,60
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),0.75-0.90,571,484,463
+04_BN3-119-G_solo,Soft +12dB (RMS-matched),>=0.90,3409,3349,3294
+04_BN3-119-G_solo,Hard +24dB,<0.50,114,28,14
+04_BN3-119-G_solo,Hard +24dB,0.50-0.55,18,9,8
+04_BN3-119-G_solo,Hard +24dB,0.55-0.65,47,21,21
+04_BN3-119-G_solo,Hard +24dB,0.65-0.75,85,44,40
+04_BN3-119-G_solo,Hard +24dB,0.75-0.90,502,416,382
+04_BN3-119-G_solo,Hard +24dB,>=0.90,3542,3476,3400
+04_BN3-119-G_solo,AWGN 20dB,<0.50,182,62,32
+04_BN3-119-G_solo,AWGN 20dB,0.50-0.55,19,6,2
+04_BN3-119-G_solo,AWGN 20dB,0.55-0.65,61,39,16
+04_BN3-119-G_solo,AWGN 20dB,0.65-0.75,94,52,45
+04_BN3-119-G_solo,AWGN 20dB,0.75-0.90,835,749,567
+04_BN3-119-G_solo,AWGN 20dB,>=0.90,3117,3071,2856
+04_BN3-119-G_solo,AWGN 10dB,<0.50,292,143,25
+04_BN3-119-G_solo,AWGN 10dB,0.50-0.55,31,14,4
+04_BN3-119-G_solo,AWGN 10dB,0.55-0.65,91,68,7
+04_BN3-119-G_solo,AWGN 10dB,0.65-0.75,156,123,42
+04_BN3-119-G_solo,AWGN 10dB,0.75-0.90,784,686,467
+04_BN3-119-G_solo,AWGN 10dB,>=0.90,2954,2914,2133
+04_BN3-119-G_solo,AWGN 0dB,<0.50,637,270,6
+04_BN3-119-G_solo,AWGN 0dB,0.50-0.55,38,21,1
+04_BN3-119-G_solo,AWGN 0dB,0.55-0.65,170,116,14
+04_BN3-119-G_solo,AWGN 0dB,0.65-0.75,232,186,28
+04_BN3-119-G_solo,AWGN 0dB,0.75-0.90,653,557,228
+04_BN3-119-G_solo,AWGN 0dB,>=0.90,2578,2528,1103
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,<0.50,103,24,4
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,0.50-0.55,35,12,8
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,0.55-0.65,49,21,7
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,0.65-0.75,90,60,21
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,0.75-0.90,553,464,315
+04_BN3-119-G_solo,Hard +24dB + AWGN 10dB,>=0.90,3478,3409,2907
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,<0.50,233,98,10
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,0.50-0.55,36,17,7
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,0.55-0.65,112,73,6
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,0.65-0.75,172,126,21
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,0.75-0.90,550,477,226
+04_BN3-119-G_solo,Hard +24dB + AWGN 0dB,>=0.90,3205,3131,1580
+05_Funk2-108-Eb_solo,Clean,<0.50,359,244,141
+05_Funk2-108-Eb_solo,Clean,0.50-0.55,29,21,21
+05_Funk2-108-Eb_solo,Clean,0.55-0.65,159,138,142
+05_Funk2-108-Eb_solo,Clean,0.65-0.75,216,195,196
+05_Funk2-108-Eb_solo,Clean,0.75-0.90,1113,1073,1073
+05_Funk2-108-Eb_solo,Clean,>=0.90,2103,2080,2065
+05_Funk2-108-Eb_solo,Soft +12dB (formula),<0.50,140,53,29
+05_Funk2-108-Eb_solo,Soft +12dB (formula),0.50-0.55,13,10,5
+05_Funk2-108-Eb_solo,Soft +12dB (formula),0.55-0.65,60,42,27
+05_Funk2-108-Eb_solo,Soft +12dB (formula),0.65-0.75,83,57,45
+05_Funk2-108-Eb_solo,Soft +12dB (formula),0.75-0.90,562,502,456
+05_Funk2-108-Eb_solo,Soft +12dB (formula),>=0.90,3121,3093,3075
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),<0.50,325,222,114
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),0.50-0.55,25,13,17
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),0.55-0.65,130,108,109
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),0.65-0.75,210,185,186
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),0.75-0.90,1095,1054,1059
+05_Funk2-108-Eb_solo,Soft +12dB (RMS-matched),>=0.90,2194,2168,2152
+05_Funk2-108-Eb_solo,Hard +24dB,<0.50,238,140,48
+05_Funk2-108-Eb_solo,Hard +24dB,0.50-0.55,16,8,8
+05_Funk2-108-Eb_solo,Hard +24dB,0.55-0.65,103,79,73
+05_Funk2-108-Eb_solo,Hard +24dB,0.65-0.75,184,164,152
+05_Funk2-108-Eb_solo,Hard +24dB,0.75-0.90,981,926,933
+05_Funk2-108-Eb_solo,Hard +24dB,>=0.90,2457,2432,2417
+05_Funk2-108-Eb_solo,AWGN 20dB,<0.50,446,297,206
+05_Funk2-108-Eb_solo,AWGN 20dB,0.50-0.55,31,22,21
+05_Funk2-108-Eb_solo,AWGN 20dB,0.55-0.65,146,126,130
+05_Funk2-108-Eb_solo,AWGN 20dB,0.65-0.75,383,336,347
+05_Funk2-108-Eb_solo,AWGN 20dB,0.75-0.90,1506,1458,1435
+05_Funk2-108-Eb_solo,AWGN 20dB,>=0.90,1467,1450,1445
+05_Funk2-108-Eb_solo,AWGN 10dB,<0.50,339,149,26
+05_Funk2-108-Eb_solo,AWGN 10dB,0.50-0.55,20,6,3
+05_Funk2-108-Eb_solo,AWGN 10dB,0.55-0.65,105,62,43
+05_Funk2-108-Eb_solo,AWGN 10dB,0.65-0.75,173,139,109
+05_Funk2-108-Eb_solo,AWGN 10dB,0.75-0.90,1021,965,819
+05_Funk2-108-Eb_solo,AWGN 10dB,>=0.90,2321,2304,1816
+05_Funk2-108-Eb_solo,AWGN 0dB,<0.50,600,206,12
+05_Funk2-108-Eb_solo,AWGN 0dB,0.50-0.55,52,39,11
+05_Funk2-108-Eb_solo,AWGN 0dB,0.55-0.65,106,83,27
+05_Funk2-108-Eb_solo,AWGN 0dB,0.65-0.75,178,157,30
+05_Funk2-108-Eb_solo,AWGN 0dB,0.75-0.90,745,693,303
+05_Funk2-108-Eb_solo,AWGN 0dB,>=0.90,2298,2264,1352
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,<0.50,234,119,41
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,0.50-0.55,25,12,11
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,0.55-0.65,78,50,35
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,0.65-0.75,118,94,72
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,0.75-0.90,1022,962,900
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 10dB,>=0.90,2502,2474,2316
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,<0.50,393,133,7
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,0.50-0.55,41,22,6
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,0.55-0.65,78,52,27
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,0.65-0.75,171,139,56
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,0.75-0.90,626,588,344
+05_Funk2-108-Eb_solo,Hard +24dB + AWGN 0dB,>=0.90,2670,2636,1583
+00_Jazz3-137-Eb_solo,Clean,<0.50,93,56,54
+00_Jazz3-137-Eb_solo,Clean,0.50-0.55,9,6,6
+00_Jazz3-137-Eb_solo,Clean,0.55-0.65,37,36,31
+00_Jazz3-137-Eb_solo,Clean,0.65-0.75,32,26,25
+00_Jazz3-137-Eb_solo,Clean,0.75-0.90,208,181,183
+00_Jazz3-137-Eb_solo,Clean,>=0.90,864,849,846
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),<0.50,54,26,24
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),0.50-0.55,6,2,2
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),0.55-0.65,12,7,6
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),0.65-0.75,33,22,25
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),0.75-0.90,176,157,153
+00_Jazz3-137-Eb_solo,Soft +12dB (formula),>=0.90,962,936,935
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),<0.50,79,41,41
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),0.50-0.55,5,3,2
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),0.55-0.65,26,26,24
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),0.65-0.75,52,42,43
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),0.75-0.90,204,185,181
+00_Jazz3-137-Eb_solo,Soft +12dB (RMS-matched),>=0.90,877,858,854
+00_Jazz3-137-Eb_solo,Hard +24dB,<0.50,55,30,24
+00_Jazz3-137-Eb_solo,Hard +24dB,0.50-0.55,12,11,10
+00_Jazz3-137-Eb_solo,Hard +24dB,0.55-0.65,13,8,8
+00_Jazz3-137-Eb_solo,Hard +24dB,0.65-0.75,36,25,24
+00_Jazz3-137-Eb_solo,Hard +24dB,0.75-0.90,241,224,220
+00_Jazz3-137-Eb_solo,Hard +24dB,>=0.90,886,865,860
+00_Jazz3-137-Eb_solo,AWGN 20dB,<0.50,75,42,22
+00_Jazz3-137-Eb_solo,AWGN 20dB,0.50-0.55,13,12,7
+00_Jazz3-137-Eb_solo,AWGN 20dB,0.55-0.65,24,16,13
+00_Jazz3-137-Eb_solo,AWGN 20dB,0.65-0.75,67,62,43
+00_Jazz3-137-Eb_solo,AWGN 20dB,0.75-0.90,310,286,262
+00_Jazz3-137-Eb_solo,AWGN 20dB,>=0.90,754,738,732
+00_Jazz3-137-Eb_solo,AWGN 10dB,<0.50,60,36,3
+00_Jazz3-137-Eb_solo,AWGN 10dB,0.50-0.55,17,12,2
+00_Jazz3-137-Eb_solo,AWGN 10dB,0.55-0.65,32,25,16
+00_Jazz3-137-Eb_solo,AWGN 10dB,0.65-0.75,68,57,49
+00_Jazz3-137-Eb_solo,AWGN 10dB,0.75-0.90,302,284,220
+00_Jazz3-137-Eb_solo,AWGN 10dB,>=0.90,764,751,665
+00_Jazz3-137-Eb_solo,AWGN 0dB,<0.50,199,119,7
+00_Jazz3-137-Eb_solo,AWGN 0dB,0.50-0.55,22,18,2
+00_Jazz3-137-Eb_solo,AWGN 0dB,0.55-0.65,36,30,1
+00_Jazz3-137-Eb_solo,AWGN 0dB,0.65-0.75,48,34,13
+00_Jazz3-137-Eb_solo,AWGN 0dB,0.75-0.90,183,169,116
+00_Jazz3-137-Eb_solo,AWGN 0dB,>=0.90,755,744,348
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,<0.50,43,20,12
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,0.50-0.55,3,1,1
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,0.55-0.65,18,10,9
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,0.65-0.75,39,29,24
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,0.75-0.90,264,249,200
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 10dB,>=0.90,876,851,814
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,<0.50,70,50,3
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,0.50-0.55,17,13,0
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,0.55-0.65,24,14,3
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,0.65-0.75,40,29,11
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,0.75-0.90,224,206,123
+00_Jazz3-137-Eb_solo,Hard +24dB + AWGN 0dB,>=0.90,868,852,490
+01_Rock3-117-Bb_solo,Clean,<0.50,162,71,23
+01_Rock3-117-Bb_solo,Clean,0.50-0.55,32,23,13
+01_Rock3-117-Bb_solo,Clean,0.55-0.65,82,46,22
+01_Rock3-117-Bb_solo,Clean,0.65-0.75,85,52,40
+01_Rock3-117-Bb_solo,Clean,0.75-0.90,581,498,456
+01_Rock3-117-Bb_solo,Clean,>=0.90,2353,2303,2284
+01_Rock3-117-Bb_solo,Soft +12dB (formula),<0.50,114,46,18
+01_Rock3-117-Bb_solo,Soft +12dB (formula),0.50-0.55,18,12,2
+01_Rock3-117-Bb_solo,Soft +12dB (formula),0.55-0.65,55,33,11
+01_Rock3-117-Bb_solo,Soft +12dB (formula),0.65-0.75,84,57,33
+01_Rock3-117-Bb_solo,Soft +12dB (formula),0.75-0.90,402,286,256
+01_Rock3-117-Bb_solo,Soft +12dB (formula),>=0.90,2622,2545,2523
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),<0.50,158,72,22
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),0.50-0.55,30,18,7
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),0.55-0.65,66,41,21
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),0.65-0.75,75,45,29
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),0.75-0.90,590,490,466
+01_Rock3-117-Bb_solo,Soft +12dB (RMS-matched),>=0.90,2376,2323,2298
+01_Rock3-117-Bb_solo,Hard +24dB,<0.50,128,44,19
+01_Rock3-117-Bb_solo,Hard +24dB,0.50-0.55,25,21,4
+01_Rock3-117-Bb_solo,Hard +24dB,0.55-0.65,60,30,7
+01_Rock3-117-Bb_solo,Hard +24dB,0.65-0.75,123,84,60
+01_Rock3-117-Bb_solo,Hard +24dB,0.75-0.90,568,464,435
+01_Rock3-117-Bb_solo,Hard +24dB,>=0.90,2391,2328,2303
+01_Rock3-117-Bb_solo,AWGN 20dB,<0.50,185,72,27
+01_Rock3-117-Bb_solo,AWGN 20dB,0.50-0.55,26,19,10
+01_Rock3-117-Bb_solo,AWGN 20dB,0.55-0.65,83,55,23
+01_Rock3-117-Bb_solo,AWGN 20dB,0.65-0.75,124,93,77
+01_Rock3-117-Bb_solo,AWGN 20dB,0.75-0.90,870,783,741
+01_Rock3-117-Bb_solo,AWGN 20dB,>=0.90,2007,1961,1935
+01_Rock3-117-Bb_solo,AWGN 10dB,<0.50,167,56,25
+01_Rock3-117-Bb_solo,AWGN 10dB,0.50-0.55,24,15,5
+01_Rock3-117-Bb_solo,AWGN 10dB,0.55-0.65,90,50,21
+01_Rock3-117-Bb_solo,AWGN 10dB,0.65-0.75,93,70,40
+01_Rock3-117-Bb_solo,AWGN 10dB,0.75-0.90,768,666,593
+01_Rock3-117-Bb_solo,AWGN 10dB,>=0.90,2153,2114,2032
+01_Rock3-117-Bb_solo,AWGN 0dB,<0.50,242,104,8
+01_Rock3-117-Bb_solo,AWGN 0dB,0.50-0.55,31,22,5
+01_Rock3-117-Bb_solo,AWGN 0dB,0.55-0.65,100,73,24
+01_Rock3-117-Bb_solo,AWGN 0dB,0.65-0.75,150,102,41
+01_Rock3-117-Bb_solo,AWGN 0dB,0.75-0.90,590,517,338
+01_Rock3-117-Bb_solo,AWGN 0dB,>=0.90,2182,2126,1440
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,<0.50,128,44,11
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,0.50-0.55,31,12,2
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,0.55-0.65,76,49,16
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,0.65-0.75,106,70,48
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,0.75-0.90,600,491,442
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 10dB,>=0.90,2354,2291,2266
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,<0.50,148,50,4
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,0.50-0.55,10,3,1
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,0.55-0.65,63,34,11
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,0.65-0.75,114,73,34
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,0.75-0.90,457,377,229
+01_Rock3-117-Bb_solo,Hard +24dB + AWGN 0dB,>=0.90,2503,2429,1634
+02_SS3-98-C_solo,Clean,<0.50,469,136,80
+02_SS3-98-C_solo,Clean,0.50-0.55,46,25,7
+02_SS3-98-C_solo,Clean,0.55-0.65,124,66,48
+02_SS3-98-C_solo,Clean,0.65-0.75,216,151,93
+02_SS3-98-C_solo,Clean,0.75-0.90,716,578,504
+02_SS3-98-C_solo,Clean,>=0.90,4019,3945,3856
+02_SS3-98-C_solo,Soft +12dB (formula),<0.50,373,104,59
+02_SS3-98-C_solo,Soft +12dB (formula),0.50-0.55,53,12,8
+02_SS3-98-C_solo,Soft +12dB (formula),0.55-0.65,107,49,32
+02_SS3-98-C_solo,Soft +12dB (formula),0.65-0.75,156,89,57
+02_SS3-98-C_solo,Soft +12dB (formula),0.75-0.90,591,404,340
+02_SS3-98-C_solo,Soft +12dB (formula),>=0.90,4310,4192,4111
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),<0.50,456,141,79
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),0.50-0.55,26,8,4
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),0.55-0.65,99,57,32
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),0.65-0.75,179,123,80
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),0.75-0.90,665,489,409
+02_SS3-98-C_solo,Soft +12dB (RMS-matched),>=0.90,4165,4083,4003
+02_SS3-98-C_solo,Hard +24dB,<0.50,343,98,54
+02_SS3-98-C_solo,Hard +24dB,0.50-0.55,35,14,6
+02_SS3-98-C_solo,Hard +24dB,0.55-0.65,94,35,30
+02_SS3-98-C_solo,Hard +24dB,0.65-0.75,134,61,45
+02_SS3-98-C_solo,Hard +24dB,0.75-0.90,625,374,342
+02_SS3-98-C_solo,Hard +24dB,>=0.90,4359,4128,4076
+02_SS3-98-C_solo,AWGN 20dB,<0.50,460,132,67
+02_SS3-98-C_solo,AWGN 20dB,0.50-0.55,39,20,7
+02_SS3-98-C_solo,AWGN 20dB,0.55-0.65,113,63,29
+02_SS3-98-C_solo,AWGN 20dB,0.65-0.75,204,130,75
+02_SS3-98-C_solo,AWGN 20dB,0.75-0.90,836,705,541
+02_SS3-98-C_solo,AWGN 20dB,>=0.90,3938,3882,3691
+02_SS3-98-C_solo,AWGN 10dB,<0.50,408,103,31
+02_SS3-98-C_solo,AWGN 10dB,0.50-0.55,38,18,12
+02_SS3-98-C_solo,AWGN 10dB,0.55-0.65,108,56,33
+02_SS3-98-C_solo,AWGN 10dB,0.65-0.75,209,131,53
+02_SS3-98-C_solo,AWGN 10dB,0.75-0.90,769,605,358
+02_SS3-98-C_solo,AWGN 10dB,>=0.90,4058,4017,3155
+02_SS3-98-C_solo,AWGN 0dB,<0.50,452,138,5
+02_SS3-98-C_solo,AWGN 0dB,0.50-0.55,51,29,5
+02_SS3-98-C_solo,AWGN 0dB,0.55-0.65,148,72,13
+02_SS3-98-C_solo,AWGN 0dB,0.65-0.75,219,118,37
+02_SS3-98-C_solo,AWGN 0dB,0.75-0.90,887,692,320
+02_SS3-98-C_solo,AWGN 0dB,>=0.90,3833,3789,1976
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,<0.50,295,73,28
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,0.50-0.55,47,18,10
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,0.55-0.65,107,53,26
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,0.65-0.75,147,73,42
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,0.75-0.90,674,421,333
+02_SS3-98-C_solo,Hard +24dB + AWGN 10dB,>=0.90,4320,4125,3872
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,<0.50,274,50,9
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,0.50-0.55,43,12,8
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,0.55-0.65,102,46,12
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,0.65-0.75,186,94,35
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,0.75-0.90,724,529,247
+02_SS3-98-C_solo,Hard +24dB + AWGN 0dB,>=0.90,4261,4090,2598

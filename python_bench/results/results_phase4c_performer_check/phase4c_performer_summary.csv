@@ -1,0 +1,7 @@
+comparison_id,metric,method_A,method_B,n_recordings,n_performers,recording_median_diff_pp,cluster_boot_ci_low_pp,cluster_boot_ci_high_pp,performers_A_better,performers_B_better,sign_test_p_two_sided,performer_mean_min_pp,performer_mean_max_pp
+H1,RPA,SwiftF0_custom_buffer128_frame_minus4,SwiftF0_custom_buffer96_frame_minus4,15,6,2.381,1.082,3.099,6,0,0.0312,0.214,4.268
+H2a,RPA,MPM_2048,MPM_1024,15,6,1.69,1.199,1.928,6,0,0.0312,1.334,2.21
+H2b,RPA,YIN_2048,YIN_1024,15,6,0.376,-2.186,1.169,3,3,1.0,-2.486,1.603
+H3,RPA,Guard_spectral_flux_onsets_c0.75_fallback1,Naive_switch_conf_ge_0.5,15,6,-3.61,-4.909,-2.991,0,6,0.0312,-4.949,-2.88
+H3,OverallAccuracy,Guard_spectral_flux_onsets_c0.75_fallback1,Naive_switch_conf_ge_0.5,15,6,-1.549,-2.301,-1.24,0,6,0.0312,-2.102,-1.053
+H4,RPA,SwiftF0_custom_buffer128_frame_minus4,SwiftF0_official_stream,15,6,-0.692,-2.445,-0.46,1,5,0.2188,-3.252,0.183

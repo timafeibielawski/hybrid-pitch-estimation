@@ -1,0 +1,13 @@
+{
+  "description": "Per path: median over all 150 repeat x track runs of each run's median per-hop compute (ms), clean condition (= exec_p50_ms_median in phase4b_timing_aggregate.csv). Fixed modelled inference time for the Phase 5b deterministic replay. Description wording corrected 2026-12-03; values unchanged.",
+  "values_ms": {
+    "MPM_1024": 0.04659999831346795,
+    "MPM_2048": 0.06610000127693638,
+    "YIN_1024": 0.047599998652003706,
+    "YIN_2048": 0.067299999500392,
+    "custom_buffer_128ms": 1.901800002087839,
+    "custom_buffer_192ms": 2.2151249995658873,
+    "custom_buffer_96ms": 1.7382999994879356,
+    "official_stream": 0.02164999932574574
+  }
+}

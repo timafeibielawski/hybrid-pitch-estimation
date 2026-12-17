@@ -1,0 +1,7 @@
+{
+  "input": "results\\results_recheck_guitarset_full15\\ALL_TRACKS_summary.csv",
+  "seed": 20261203,
+  "n_boot": 10000,
+  "unit": "performer (first two characters of the GuitarSet track id)",
+  "status": "exploratory; not part of the pre-specified analysis"
+}

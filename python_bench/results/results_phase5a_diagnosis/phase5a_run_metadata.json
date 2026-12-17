@@ -1,0 +1,107 @@
+{
+  "generated": "2026-12-03T16:36:11.094243+00:00",
+  "script": "python_bench/phase5a_diagnosis.py",
+  "inputs": [
+    "python_bench/results/results_recheck_guitarset_full15/ (read-only)",
+    "python_bench/phase2_guitarset_selection_audit.csv",
+    "data/guitarset"
+  ],
+  "tracks": [
+    "00_BN1-129-Eb_solo",
+    "01_Funk3-112-C#_solo",
+    "02_Jazz1-130-D_solo",
+    "03_Rock1-130-A_solo",
+    "04_SS1-100-C#_solo",
+    "05_BN2-131-B_solo",
+    "00_Funk1-114-Ab_solo",
+    "01_Jazz2-110-Bb_solo",
+    "02_Rock2-142-D_solo",
+    "03_SS2-88-F_solo",
+    "04_BN3-119-G_solo",
+    "05_Funk2-108-Eb_solo",
+    "00_Jazz3-137-Eb_solo",
+    "01_Rock3-117-Bb_solo",
+    "02_SS3-98-C_solo"
+  ],
+  "deployable_guard": "Guard_spectral_flux_onsets_c0.75_fallback1",
+  "naive": "Naive_switch_conf_ge_0.5",
+  "hybrid_base": "MPM_1024 + custom 128 ms SwiftF0 frame [-4]",
+  "variants": {
+    "guard_deployable": {
+      "confidence_threshold": 0.75,
+      "use_clarity_fallback": true,
+      "grace_ms": 25.0
+    },
+    "abl_no_leash": {
+      "confidence_threshold": 0.75,
+      "use_clarity_fallback": true,
+      "grace_ms": 25.0,
+      "use_leash": false
+    },
+    "abl_leash_plus4x": {
+      "confidence_threshold": 0.75,
+      "use_clarity_fallback": true,
+      "grace_ms": 25.0,
+      "leash_multiples": [
+        2.0,
+        0.5,
+        0.25,
+        4.0
+      ]
+    },
+    "abl_no_fallback": {
+      "confidence_threshold": 0.75,
+      "use_clarity_fallback": false,
+      "grace_ms": 25.0
+    },
+    "abl_no_stale": {
+      "confidence_threshold": 0.75,
+      "use_clarity_fallback": true,
+      "grace_ms": 25.0,
+      "use_stale": false
+    },
+    "abl_no_grace": {
+      "confidence_threshold": 0.75,
+      "use_clarity_fallback": true,
+      "grace_ms": 25.0,
+      "use_grace": false
+    },
+    "abl_streak1": {
+      "confidence_threshold": 0.75,
+      "use_clarity_fallback": true,
+      "grace_ms": 25.0,
+      "min_streak": 1
+    },
+    "abl_no_gap": {
+      "confidence_threshold": 0.75,
+      "use_clarity_fallback": true,
+      "grace_ms": 25.0,
+      "use_gap": false
+    },
+    "abl_conf_0.50": {
+      "confidence_threshold": 0.5,
+      "use_clarity_fallback": true,
+      "grace_ms": 25.0
+    },
+    "abl_all_rules_off": {
+      "confidence_threshold": 0.4999999,
+      "use_clarity_fallback": true,
+      "grace_ms": 25.0,
+      "use_leash": false,
+      "use_stale": false,
+      "use_grace": false,
+      "min_streak": 1,
+      "use_gap": false
+    }
+  },
+  "validation": "every frozen hybrid (12 guards + naive + MPM_1024) reproduced to <=1e-12 on all metrics; instrumented arbitration array-equal to thesis_recheck.hybrid_arbitration; spectral-flux onset counts equal frozen; frame-level RPA equals frozen RPA",
+  "status": "diagnostic on all 15 tracks; not confirmatory (Phase 5c is the confirmatory test)",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "mir_eval": "0.8.2"
+  },
+  "runtime_s": 104.7
+}

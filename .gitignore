@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+rust/hybrid_pitch_gdext/target/
+godot/.godot/
+data/

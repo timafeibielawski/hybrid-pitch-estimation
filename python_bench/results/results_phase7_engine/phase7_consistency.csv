@@ -1,0 +1,4 @@
+run_id,dsp_frames,dsp_timestamps_match,dsp_agree_1cent,dsp_voicing_agree,dsp_disagree_frames,ai_results,ai_timestamps_match,ai_agree_1cent,ai_conf_max_abs_diff,ai_voiced_decision_agree,pass_99pct
+ref_off_r1,5008,True,1.0,1.0,0,4996,True,1.0,7.768615722658634e-06,1.0,True
+ref_off_r2,5008,True,1.0,1.0,0,4996,True,1.0,7.768615722658634e-06,1.0,True
+ref_off_r3,5008,True,1.0,1.0,0,4996,True,1.0,7.768615722658634e-06,1.0,True
